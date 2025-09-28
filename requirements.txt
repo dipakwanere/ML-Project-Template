@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+xgboost
+scikit-learn
+pandas
+pyyaml
+pytest
+python-dotenv
+evidently
+mlflow
+boto3

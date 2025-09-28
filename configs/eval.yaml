@@ -1,0 +1,8 @@
+metrics:
+  - accuracy
+  - f1_macro
+  - precision_macro
+  - recall_macro
+thresholds:
+  accuracy: 0.9
+  f1_macro: 0.85

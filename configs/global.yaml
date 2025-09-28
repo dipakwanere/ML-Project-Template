@@ -1,0 +1,4 @@
+project_name: iris-mlops
+seed: 42
+artifacts_dir: artifacts
+model_registry: local

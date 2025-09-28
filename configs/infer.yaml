@@ -1,0 +1,8 @@
+model_uri: artifacts/models/iris_xgb.json
+service:
+  host: 0.0.0.0
+  port: 8080
+batch_size: 100
+monitoring:
+  drift_threshold: 0.1
+  performance_window: 1000

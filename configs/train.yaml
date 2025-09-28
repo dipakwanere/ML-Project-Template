@@ -1,0 +1,8 @@
+model: xgboost
+hyperparams:
+  n_estimators: 150
+  max_depth: 4
+  learning_rate: 0.1
+cv:
+  folds: 5
+log_metrics: [accuracy, f1_macro]
